@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width : 100vw;
+            height : 100vh;
+            display  : flex;
+            
+        }
+        .boxes{
+            width : 20vw;
+            height : 90vh;
+            border : 2px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+
+        .copy , .colorCode , .generate{
+            margin-top: 10px;
+            padding  : 5px;
+            background-color: rgb(233, 218, 201);
+            border-radius : 5px;
+        }
+
+        
+          
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+             <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+        <div class="boxes box">
+             <p class="colorCode">rgb(0,0,0)</p>
+    <button class="generate">Generate</button>
+    <!-- <button class="copy">Copy</button> -->
+        </div>
+     
+        
+    </div>
+</div>
+
+    <script>
+       function randomcolorGenerator() { 
+            let r = Math.ceil(Math.random() * 255);
+            let g = Math.ceil(Math.random() * 255);
+            let b = Math.ceil(Math.random() * 255);
+            return `rgb(${r} , ${g} , ${b})`;
+        }
+
+        let g = document.querySelectorAll(".generate");
+        
+        g.forEach((btn) => {
+        
+          btn.addEventListener( "click" , () => {
+          let box = btn.closest(".box");
+          let color = randomcolorGenerator();
+          box.style.backgroundColor = color;
+          btn.style.backgroundColor = color ;
+          
+          box.querySelector(".colorCode").textContent = color; 
+           })
+        });
+
+        
+        
+        
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+

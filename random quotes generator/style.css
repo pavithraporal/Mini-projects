@@ -1,0 +1,15 @@
+*{
+margin: 0;
+padding: 0;
+}
+
+.container{
+    width: 40vw;
+    height : auto;
+    border : 2px solid black;
+    border-radius: 7px;
+    text-align: center;
+    background-color: rgb(182, 249, 249);
+    font-family: italic;
+}
+
